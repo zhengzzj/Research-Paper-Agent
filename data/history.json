@@ -1686,7 +1686,61 @@
       "pushed_time": "2026-11-27T07:57:37.715573+00:00",
       "quality_score": null,
       "relevance_score": null
+    },
+    {
+      "arxiv_id": "2611.35465",
+      "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
+      "authors": [
+        "Wei-Yao Wang",
+        "Kazuya Tateishi",
+        "Takashi Shibuya",
+        "Shusuke Takahashi",
+        "Yuki Mitsufuji"
+      ],
+      "abstract": "Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric, flat memories and select actions myopically, without evaluating whether an action can reduce uncertainty in subsequent retrieval steps before executing it. In this paper, we propose VideoNPC, an agentic Navigation framework that includes a multimodal navigational memory with Predictive Control for long-video understanding. To organize long videos for relational navigation, the memory consists of a multimodal index that encodes visual streams and text captions into a unified space and a locator-concept-evidence graph that retrieves multifaceted and grounded relations. In parallel, we introduce model predictive retrieval control (MPRC), which asks the agent to plan candidate proposals and tool-execution actions and then selects one for execution using a verifier that evaluates the expected utility gain estimated by a dynamics model. Unlike conventional direct reason-then-act pipelines, MPRC anticipates downstream information consequences through receding-horizon planning. Experiments on EgoSchema, LVBench, VideoMME, and LongVideoBench demonstrate that VideoNPC achieves relative improvements of 5.4% over agentic baselines and 7.8% over its strongest base model, highlighting the benefits of combining multimodal navigational memory with uncertainty-aware receding-horizon planning.",
+      "published": "2026-11-26T03:23:48+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2611.35465v1",
+      "first_seen_time": "2026-12-01T15:43:07.927003+00:00",
+      "pushed_time": "2026-12-01T15:40:47.899328+00:00",
+      "quality_score": null,
+      "relevance_score": null
+    },
+    {
+      "arxiv_id": "2611.35368",
+      "title": "VideoDispatch: Global Planning and Local Searching for Long Video Understanding",
+      "authors": [
+        "Chenwei Xu",
+        "Rahul Ghosh",
+        "Han Liu"
+      ],
+      "abstract": "We present VideoDispatch, a multi-agent pipeline for agentic long video understanding. VideoDispatch contains two parts: a Root agent and Subagents. The Root agent first takes a glance at the whole video by seeing low-resolution frames and writes notes about those seen frames. The Root agent also decides which frames to keep for supporting the final answer. It then dispatches several Subagents with different subtasks. Each subtask is a natural-language instruction that tells the Subagent what to find. The Subagent first uses CLIP embedding similarity to find the frames that best match its instruction. It views these frames and decides whether to search again, view more frames, or answer the subtask. Once it answers, it returns the answer to the Root agent together with the supporting frames. Finally, the Root agent answers the question using its own notes and kept frames from the glance, together with the Subagents' answers and supporting frames. On three long-video benchmarks with the same backbone for all methods, VideoDispatch matches the strongest video agents while using fewer tokens. At an equal token budget, it also outperforms uniform frame sampling on LVBench and LongVideoBench long.",
+      "published": "2026-11-26T00:35:56+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2611.35368v1",
+      "first_seen_time": "2026-12-01T15:43:07.929588+00:00",
+      "pushed_time": "2026-12-01T15:40:47.899328+00:00",
+      "quality_score": null,
+      "relevance_score": null
+    },
+    {
+      "arxiv_id": "2611.29154",
+      "title": "MVAgent: Per-Video Agents under Global Coordination for Multi-Video Understanding",
+      "authors": [
+        "Kewei Wei",
+        "XueXiang Wen",
+        "Bocheng Hu",
+        "Weili Xu",
+        "Haiyang Yu",
+        "Kaiyue Zhou",
+        "Gaoang Wang"
+      ],
+      "abstract": "Multi-video understanding requires systems to combine evidence from different videos for cross-video reasoning. Answering such questions involves two kinds of decisions. Observation decisions must adapt to each video's content, whereas cross-video judgments require relating evidence from different videos based on the question. Most existing agents make both kinds of decisions in one controller, whose context accumulates observations from every video. We separate them in MVAgent, a training-free Multi-Video Understanding Agent framework with one LocalAgent per video. Each LocalAgent plans observations of its own video and keeps a private observation history. A GlobalAgent coordinates cross-video reasoning by instructing the LocalAgents and combining their reports with joint observation. We evaluate MVAgent on CVBench, MVU-Eval, and CrossVid, using three Qwen3.5 models of different sizes and GPT-6-sol. With Qwen3.5, our framework improves aggregate benchmark scores by 5.1 points on average over Single-pass inference with the same model and by 5.0 points over the strongest prior agent using the same model. With GPT-6-sol, the average gain over Single-pass inference with the same model is 4.3 points. On the same hardware, MVAgent also runs 1.8-2.7 times faster than prior agents of comparable size.",
+      "published": "2026-11-22T02:24:08+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2611.29154v1",
+      "first_seen_time": "2026-12-01T15:43:07.932376+00:00",
+      "pushed_time": "2026-12-01T15:40:47.899328+00:00",
+      "quality_score": null,
+      "relevance_score": null
     }
   ],
-  "last_email_sent_time": "2026-11-27T07:57:37.715573+00:00"
+  "last_email_sent_time": "2026-12-01T15:40:47.899328+00:00"
 }
