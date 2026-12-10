@@ -1792,7 +1792,85 @@
       "pushed_time": "2026-12-05T07:17:53.861838+00:00",
       "quality_score": null,
       "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.13126",
+      "title": "V-Socrate: Socratic Multi-Agent Keyframe Selection for Long Video Understanding",
+      "authors": [
+        "Jiepeng Zhou",
+        "Huanyao Zhang",
+        "Jin Cui",
+        "Shen Li",
+        "Jiaye Lin",
+        "Yongqiang Zhao",
+        "Hongzhen Huang",
+        "Linyu Li",
+        "Guang Liu"
+      ],
+      "abstract": "Multimodal large language models encode videos as visual tokens, but hour-long inputs quickly exceed practical context and compute budgets, motivating compact, question-relevant keyframe selection as a practical strategy for long-video question answering. Many training-free selectors use one-shot relevance or coverage scores and may miss temporally sparse evidence. Iterative video agents reduce this risk but often couple evidence acquisition with answering or use proprietary LLMs as selectors, limiting open-source reproducibility. We therefore present V-Socrate, a training-free, duration-aware explore-then-verify framework that decouples candidate-frame exploration from full-resolution visual verification. In Phase I, the Selection Agent directly explores the raw video and proposes candidate frame IDs; in Phase II, an independent Reflector Agent inspects the corresponding frames at full resolution and either returns targeted feedback for re-exploration or confirms the set for the frozen downstream VLM. Experiments across three open-source VLMs on LongVideoBench and Video-MME show that V-Socrate generally improves accuracy while passing fewer frames to the downstream VLM. With Qwen3-VL-8B, it reaches 66.19 on LongVideoBench, outperforming the strongest frame-selection baseline by 3.21 points while using 12.5% fewer frames than Uniform. On Video-MME, it reaches 67.22 overall and outperforms Uniform by 1.33 points across the 1,800 medium- and long-video questions. It also outperforms existing video-agent pipelines under matched open-source backbones.",
+      "published": "2026-12-08T13:06:27+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.13126v1",
+      "first_seen_time": "2026-12-10T14:11:39.315722+00:00",
+      "pushed_time": "2026-12-10T14:09:58.944910+00:00",
+      "quality_score": null,
+      "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.11425",
+      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+      "authors": [
+        "Ruize Ma",
+        "Haosheng Zuo",
+        "Mingyu Pei",
+        "Yilei Jiang",
+        "Zheng Ma",
+        "Jiatong He",
+        "Hao Zheng",
+        "Zongpu Zhang",
+        "Bo Wang",
+        "Yi Feng",
+        "Chuanyi Li",
+        "Vincent Ng",
+        "Xin Wang",
+        "Wenxiu Sun",
+        "Xiangyu Yue",
+        "Zhen Wu",
+        "Jianbing Zhang",
+        "Xinyu Dai",
+        "Lewei Lu"
+      ],
+      "abstract": "Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-to-video agents use executable programs to create dynamic visuals, they produce non-interactive videos rather than decks that speakers and audiences can control live. We introduce Code2LiveDeck for live HTML presentation generation, transforming natural language requests into self-contained, browser-executable decks satisfying both visual and runtime behavioral requirements. However, frontier models often omit requested runtime behaviors in their initial outputs, while authoring trajectories that capture inspection and revision with browser feedback remain scarce. We propose LiveDeck, an agentic framework that collects complete authoring trajectories with browser feedback to build LiveDeck-SFT-8k. These trajectories enable supervised fine-tuning of a compact 9B open-weight model to learn generation, revision, and progression. To reduce repeated inspection and revision in code-driven visual authoring, we further employ on-policy self-distillation (OPSD) to distill stage-end revision knowledge into earlier authoring decisions. We also introduce LiveDeckBench, which evaluates runtime animations and user-triggered interactions through live browser execution and multiplicatively combines static and dynamic quality. Experiments reveal a substantial gap between static appearance and runtime behavior across leading LLMs. With OPSD, our 9B model uses 16.1% fewer authoring turns than SFT and also improves its Total score from 50.3 to 54.5. The project page is available at https://ruize-ma.github.io/Code2LiveDeck/.",
+      "published": "2026-12-07T16:32:26+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.11425v2",
+      "first_seen_time": "2026-12-10T14:11:39.318320+00:00",
+      "pushed_time": "2026-12-10T14:09:58.944910+00:00",
+      "quality_score": null,
+      "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.10424",
+      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+      "authors": [
+        "Keda Tao",
+        "Yuxuan Wang",
+        "Zhenghao Xing",
+        "Minghao Han",
+        "Wenjie Du",
+        "Qize Yang",
+        "Yunfei Chu",
+        "Yangze Li",
+        "Pheng-Ann Heng",
+        "Jin Xu",
+        "Huan Wang"
+      ],
+      "abstract": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant observations. Although video agents inspired by \"thinking with images\" introduce interactive visual tools, many still rely on coarse initial frame scans to localize candidate regions, which has challenged the resolution of the fundamental trade-off between temporal coverage and sampling density. To this end, we introduce ParaOmniAgent, a native omnimodal agent that synergizes active media exploration with parallel sub-agent delegation. ParaOmniAgent actively interrogates audio-visual streams, dynamically modulating sampling density and spatial resolution according to reasoning demands while retaining directly acquired raw media for cross-round reasoning. To alleviate the context memory bottleneck, we design a SubAgent tool that executes delegated subtasks in parallel within isolated contexts, guided by task-specific prompts from the main agent, and returns concise textual findings. To operationalize this framework, we couple mixed agentic supervised fine-tuning with Joint Main--Sub Group Sequence Policy Optimization (JMS-GSPO). By propagating trajectory-level advantages from the main agent, JMS-GSPO jointly optimizes main agent orchestration and sub-agent perception without requiring auxiliary subtask rewards. Extensive experiments demonstrate that ParaOmniAgent achieves state-of-the-art performance, consistently outperforming the agentic and static models. Compared with the end-to-end baseline, ParaOmniAgent delivers average absolute gains of 8.3, 16.2, 5.8, and 12.4 percentage points on the VQA, TG, AVQA, and L-AVQA tasks, respectively, while using fewer total tokens.",
+      "published": "2026-12-07T06:26:46+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.10424v1",
+      "first_seen_time": "2026-12-10T14:11:39.320636+00:00",
+      "pushed_time": "2026-12-10T14:09:58.944910+00:00",
+      "quality_score": null,
+      "relevance_score": null
     }
   ],
-  "last_email_sent_time": "2026-12-05T07:17:53.861838+00:00"
+  "last_email_sent_time": "2026-12-10T14:09:58.944910+00:00"
 }
