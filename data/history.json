@@ -1870,7 +1870,64 @@
       "pushed_time": "2026-12-10T14:09:58.944910+00:00",
       "quality_score": null,
       "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.10379",
+      "title": "Reflective Dual-level Memory-augmented Agent for Long Video Comprehension",
+      "authors": [
+        "Chulun Zhou",
+        "Chunkang Zhang",
+        "Xingjie Zhuang",
+        "Jialong Tang",
+        "Baosong Yang",
+        "Wai Lam"
+      ],
+      "abstract": "Long video comprehension has emerged as a vital frontier in multimodal intelligence, yet existing Large Multimodal Models (LMMs) face severe scalability bottlenecks in high-throughput scenarios with massive concurrent queries. Conventional paradigms redundantly re-encode lengthy visual-audio streams for every incoming request or rely on fragile, fragmented pipelines across disparate models. In this paper, we propose the Reflective Memory-Augmented Video Agent (ReMAVA), an end-to-end framework enabling synergistic visual-audio reasoning within a unified model architecture. ReMAVA introduces a decoupled dual-level memory: an asynchronous recorder pre-builds a query-agnostic persistent memory as a reusable chronological index across queries, while the unified agent maintains a query-specific working memory online to track dynamic reasoning traces and cross-step evidence. By seamlessly toggling between structured memory retrieval and selective fine-grained inspection over raw multimodal streams, ReMAVA effectively resolves the trade-off between perception efficiency and fine-grained localization. To train the agent over extensive temporal horizons, we introduce a Proximity-aware Localization Reward under reinforced learning. Compared to conventional IoU-based reward, our reward provides dense, scale-invariant distance guidance, steering the agent toward precise evidence localization. Extensive experiments across four challenging long video benchmarks demonstrate that ReMAVA consistently outperforms competitive baselines. Further analysis confirms its strong reflective reasoning capability, exhibiting notable robustness against corrupted persistent memories while maintaining superior efficiency-accuracy trade-offs.",
+      "published": "2026-12-07T05:42:08+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.10379v1",
+      "first_seen_time": "2026-12-14T13:43:02.691559+00:00",
+      "pushed_time": "2026-12-14T13:41:15.232734+00:00",
+      "quality_score": null,
+      "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.07981",
+      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "authors": [
+        "Qiushi Lyu",
+        "Qianlan Yang",
+        "Ziqi Pang",
+        "Dongxu Li",
+        "Wentao Wu",
+        "Aleksei Timofeev",
+        "Zhe Gan",
+        "Yu-Xiong Wang",
+        "Liang-Yan Gui"
+      ],
+      "abstract": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks. Instantiated on LVBench, Ref2Stream yields LVBench-Ref2Stream, which mixes past, present, and future questions under strict sequential access and evaluates both answer accuracy and answer latency. Existing streaming video methods typically improve efficiency or response timing through predefined compression, retrieval, or response policies, while offline video agents perform adaptive evidence gathering but assume access to the full video and target question. We introduce PIVOT (Planning over Incremental Video Observations for Timely Answering), a unified agentic framework that incrementally updates bounded memory from the observed stream and uses a planner-controlled action loop to retrieve relevant memory, analyze current evidence, reflect on candidate answers, and decide whether to answer or defer. Our work suggests that agentic reasoning is a promising direction for building streaming long-video systems that can adaptively gather evidence and answer only when sufficient information has been observed. We release our code and benchmark at: https://github.com/AlfredLyu/PIVOT.",
+      "published": "2026-12-04T18:59:46+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.07981v1",
+      "first_seen_time": "2026-12-14T13:43:02.694756+00:00",
+      "pushed_time": "2026-12-14T13:41:15.232734+00:00",
+      "quality_score": null,
+      "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.06693",
+      "title": "Learning to Compile Video Corpora for Agentic Analysis",
+      "authors": [
+        "Seongsu Ha",
+        "Baiqi Li",
+        "Gedas Bertasius"
+      ],
+      "abstract": "Analyzing large video corpora requires more than retrieving relevant clips. Questions often demand comparisons across recordings and the integration of visual evidence with reports and statistics. Current video agents operate either on unprocessed corpus files or on hand-designed indices, neither of which is organized around the analyses the corpus must support. As a result, agents repeat the same searches and computations across questions, which is costly and error-prone. We propose Video Corpus Compiler (VCC), a framework that learns how to organize multimodal video corpora and develop reusable procedures for investigating them. Starting from a coding agent on the raw corpus, VCC uses training questions to iteratively revise the corpus representation, the tools that operate on it, and the strategies for analyzing it, retaining changes that improve accuracy or reduce query cost. These three components form a compiled corpus that is reused for new questions, turning recurring searches and computations into directly queryable information and executable operations. To evaluate VCC, we introduce VCI, a benchmark for Video Corpus Intelligence comprising 2,100 analytical questions that require combining evidence from many games across 5,670 hours of sports video, game reports, and statistics. Across basketball and soccer, VCC improves accuracy by 31.5 points over the raw corpus and 30 points over the strongest hand-designed representation for each sport, with 29.3% and 51.9% fewer tokens per question, respectively. The corpus organization, tools, and strategies learned on one sport transfer to a different sport, improving accuracy by 36 points without any training questions from the target sport. A corpus compiled for one agent also improves the accuracy of a different agent by 6 points. Code and data are available at https://github.com/seongsuha/VCC.",
+      "published": "2026-12-04T01:30:09+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.06693v1",
+      "first_seen_time": "2026-12-14T13:43:02.697905+00:00",
+      "pushed_time": "2026-12-14T13:41:15.232734+00:00",
+      "quality_score": null,
+      "relevance_score": null
     }
   ],
-  "last_email_sent_time": "2026-12-10T14:09:58.944910+00:00"
+  "last_email_sent_time": "2026-12-14T13:41:15.232734+00:00"
 }
