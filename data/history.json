@@ -1927,7 +1927,76 @@
       "pushed_time": "2026-12-14T13:41:15.232734+00:00",
       "quality_score": null,
       "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.25695",
+      "title": "CourtNet: From Basketball Broadcast to Tactic Recognition",
+      "authors": [
+        "Yirong Hu",
+        "Jiayuan Rao",
+        "Yu Zhang",
+        "Zhenhua Zhao",
+        "Jihao Long",
+        "Wei Hu"
+      ],
+      "abstract": "Reconstructing player and ball trajectories from broadcast video provides a spatial representation of basketball games for motion analysis and tactical reasoning. Yet camera changes and occlusions leave incomplete observations of play. In this work, we study two tasks, basketball game state reconstruction (GSR) and tactic recognition, and introduce CourtBench to support their evaluation. Its GSR part pairs broadcast clips with player-ball trajectories across 98 games, while its tactical part assesses recognition of tactics from game states. We propose CourtNet to recover these states and analyze tactical interactions. CourtNet-GSR combines visual reconstruction and trajectory completion to estimate identity-consistent 2D player positions and 3D ball positions, while CourtNet-Tactic uses the recovered trajectories for tactic recognition. For the GSR task, CourtNet-GSR achieves 66.1 GS-HOTA compared with 50.9 for previous baseline. On reconstructed trajectories, CourtNet-Tactic achieves micro-F1 scores of 61.9 for tactical event recognition. Taken together, this work establishes a task-driven foundation for basketball tactical analysis from broadcast video and provides it with strong automatic pipelines.",
+      "published": "2026-12-16T00:43:36+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.25695v1",
+      "first_seen_time": "2026-12-19T04:54:53.554409+00:00",
+      "pushed_time": "2026-12-19T04:51:17.625820+00:00",
+      "quality_score": null,
+      "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.28881",
+      "title": "AdMuse Video: A Video Agent for End-to-End Advertising Video Production",
+      "authors": [
+        "Yuang Zhang",
+        "Haoran Wang",
+        "Junqi Cheng",
+        "Tianyi Wang",
+        "Rong Wang",
+        "Lingxiao Lu",
+        "Zeyu Chen",
+        "Jiaxi Gu",
+        "Qiyao Wang",
+        "Chunhao Tian",
+        "Hongyi Yang",
+        "Zixun Zhan",
+        "Yihang Li",
+        "Qinglin Lu"
+      ],
+      "abstract": "We present AdMuse Video, an agentic system for automated advertising video production. Given multimodal information about the promoted product, the system aims to generate a comprehensive creative narrative and a set of marketing assets, then compose them into an engaging advertising video. While existing video agents primarily focus on general-purpose video creation, we propose to learn from the collection of real-world advertisements and develop effective advertising practices as a library of marketing skills and creative examples, thus maximizing campaign performance via domain-specific knowledge. Equipped with this knowledge, the agent can effectively translate a creative concept into an executable and reusable project through a declarative canvas with multimedia components. Moreover, the agent can also draw inspiration from high-performing samples and adapt their creative skeleton to a target product, achieved through a novel reference-guided replication framework. To broadly evaluate the quality of the generated advertising videos, we construct a challenging benchmark named AdMuse-Replica, spanning 10 different creative categories across 14 marketing industries. Extensive experiments show that AdMuse Video outperforms general-purpose video creation baselines, receiving 62.3% of the votes in a head-to-head human preference, and achieves a 2.6$\\times$ speedup over general agentic frameworks.",
+      "published": "2026-12-17T15:10:22+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.28881v1",
+      "first_seen_time": "2026-12-19T04:54:53.557161+00:00",
+      "pushed_time": "2026-12-19T04:51:17.625820+00:00",
+      "quality_score": null,
+      "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.27759",
+      "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+      "authors": [
+        "Yuho Lee",
+        "Jisu Shin",
+        "Chanjoong Kim",
+        "Minsun Yu",
+        "Hayoon Park",
+        "Jihwan Bang",
+        "Juntae Lee",
+        "Kyuwoong Hwang",
+        "Fatih Porikli",
+        "Hwanjun Song"
+      ],
+      "abstract": "Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under limited camera field of view, their questions frequently contain false premises, referential or temporal ambiguities, or unverifiable details. Existing video QA benchmarks and memory agents focus almost exclusively on finding an answer or making a binary refusal decision, leaving untested whether agents can explain why a question cannot be answered as asked. We introduce EgoDIA, a diagnostic abstention benchmark over 211 long egocentric recordings totaling 503 hours from Ego4D and EgoLife. EgoDIA provides 2,340 human-verified queries comprising 1,638 unattested queries across three defect families and seven categories alongside 702 paired attested queries, scoring fine-grained defect diagnosis separately from binary refusal. We evaluate 14 video-agent and abstention methods on three shared multimodal large language model backbones, alongside 19 standalone models. The best method reaches only 34.4% diagnosis recall averaged over the three backbones. Providing annotated evidence windows to memory agents yields minimal diagnostic gains, pointing to post-retrieval query verification as a major bottleneck. Finally, test-time thinking mainly suppresses false refusals, while fine-tuning on EgoDIA raises diagnosis recall to 69.5% on seen defect types. Controlled ablations suggest reliance on question priors under mismatched evidence and poor transfer to a held-out defect family.",
+      "published": "2026-12-17T02:11:29+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.27759v1",
+      "first_seen_time": "2026-12-19T04:54:53.559584+00:00",
+      "pushed_time": "2026-12-19T04:51:17.625820+00:00",
+      "quality_score": null,
+      "relevance_score": null
     }
   ],
-  "last_email_sent_time": "2026-12-14T13:41:15.232734+00:00"
+  "last_email_sent_time": "2026-12-19T04:51:17.625820+00:00"
 }
