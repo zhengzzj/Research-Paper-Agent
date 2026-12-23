@@ -1996,7 +1996,69 @@
       "pushed_time": "2026-12-19T04:51:17.625820+00:00",
       "quality_score": null,
       "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.37373",
+      "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
+      "authors": [
+        "Yuxi Chen",
+        "Yingrui Wang",
+        "Yan Zhang",
+        "Yuecong Xu",
+        "Yeying Jin"
+      ],
+      "abstract": "Specialized video agents tell multi-shot stories through structured production workflows, and general-purpose agent harnesses can now load such workflows as reusable skills. Benchmarks that score only the final video cannot tell whether these mechanisms survive the transfer, or what an agent does once generation goes wrong. We introduce VAgentX, a process-aware benchmark for video-generation agents built on 150 original task specifications and on repair cases derived from 30 base films. It covers tasks including video generation, execution under injected tool failures, and repair of defects that the agent must find itself, and every agent uses the same planning model and generation backend. A vision-language judge scores evidence-bound propositions, missing evidence is reported as coverage instead of being counted as failure, and plans, prompts, and tool-call ledgers are scored separately from the delivered video. We also rebuild three specialized agents as harness skills and compare each with its source agent and with the harness alone. In the Video Generation task, we observe that content quality barely separates multi-shot systems, whose identity explains at most 3.5% of per-film variance. In the Fault Recovery task, we observe that no agent checks what it delivers, and a silently corrupted clip survives in 38-54% of the harness films we can verify. In the Defect Repair task, we observe severe bias in previous outcome-based benchmarks that focus only on the quality of the defect fix without evaluating the agent's diagnosis or cost-effectiveness. Together, these results suggest that a video agent should be judged by how it reaches its film, not only by the film it delivers.",
+      "published": "2026-12-22T16:09:52+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.37373v1",
+      "first_seen_time": "2026-12-23T05:47:02.668116+00:00",
+      "pushed_time": "2026-12-23T05:44:16.541426+00:00",
+      "quality_score": null,
+      "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.33451",
+      "title": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+      "authors": [
+        "Qi Liu",
+        "Yao Yu",
+        "Yulin Wang",
+        "Xiaoyang Yuan",
+        "Zhi Huang",
+        "Bangjie Deng",
+        "Xiaoxuan Lu",
+        "Jiayue Meng",
+        "Yuhong Kan",
+        "Haoming Chen",
+        "Chengge Wen",
+        "Zhenda Li",
+        "Renee Jia",
+        "Liying Liang"
+      ],
+      "abstract": "When developers replace the language model in an agent, which parts of the surrounding software, or harness, are worth keeping? To distinguish the benefits of reuse from those of further development, we examined the comparisons reported in 35 studies. Seventeen studies provided 22 comparisons in a new setting. In 15 of these, the transferred harness or component remained unchanged. In two studies of coding agents, transferring a complete harness across model families improved task success by 3.4 to 10.1 percentage points over the initial configuration. Neither study isolated the contributions of individual tools or middleware on the new models. Paired comparisons in three other studies show how the choice of baseline affects the case for reuse. For video agents, reuse improved accuracy over the initial configuration in five of six planner transfers but fell short of a harness developed for the receiving planner in all six. In a study spanning four domains, adapting a transferred harness outperformed independent development in one domain. When the optimizer also inherited and updated the search history, reuse performed better in all four. We propose FT-Eval to compare these strategies under matched adaptation and inference budgets.",
+      "published": "2026-12-20T16:26:18+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.33451v2",
+      "first_seen_time": "2026-12-23T05:47:02.699822+00:00",
+      "pushed_time": "2026-12-23T05:44:16.541426+00:00",
+      "quality_score": null,
+      "relevance_score": null
+    },
+    {
+      "arxiv_id": "2612.30006",
+      "title": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
+      "authors": [
+        "Kangsan Kim",
+        "Bhagyashree Puranik",
+        "Rohit Gupta",
+        "Jayakrishnan Unnikrishnan"
+      ],
+      "abstract": "Current long video agents ignore how long the user is willing to wait. Given a short time budget, they frequently fail to answer within the budget, and when forced to answer, they are much less accurate. To address this, we introduce time-budgeted long video question answering, a new problem in which a video agent must answer within a user-specified wall-clock budget, and study how to train agents to adapt their strategy to the given budget. We first build a time-budgeted harness that reports the remaining time at every turn and enforces a strict deadline, and train VideoTBA, an 8B multimodal LLM agent, in two stages. Supervised fine tuning distills a teacher, whose trajectories are timed by a simulated student clock, which predicts how long each turn would take the student, so that it learns its own pace. Next, we introduce Time-Budgeted GRPO which rewards answers given in time and grounded in the retrieved evidence. Evaluated under diverse time budgets from 15 to 120 seconds on four long-video reasoning benchmarks, VideoTBA sets a new Pareto front of accuracy over time budgets. VideoTBA is the most accurate method at every time budget on all four benchmarks, by up to 12.1 points, while answering in time on at least 97% of the questions. Ablation studies show that the simulated clock adds up to 5.8 points over pacing by the teacher's clock and that the grounding judge keeps GRPO from running out the clock. Moreover, with a long budget, our time-budgeted SFT model beats the same student trained without a budget on three of four benchmarks, by up to 3.6 points. Together, these results show that teaching a video agent to plan around its time budget lets it answer in time without giving up accuracy.",
+      "published": "2026-12-18T04:12:17+00:00",
+      "pdf_url": "https://arxiv.org/pdf/2612.30006v1",
+      "first_seen_time": "2026-12-23T05:47:02.702185+00:00",
+      "pushed_time": "2026-12-23T05:44:16.541426+00:00",
+      "quality_score": null,
+      "relevance_score": null
     }
   ],
-  "last_email_sent_time": "2026-12-19T04:51:17.625820+00:00"
+  "last_email_sent_time": "2026-12-23T05:44:16.541426+00:00"
 }
